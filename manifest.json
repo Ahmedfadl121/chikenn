@@ -1,0 +1,21 @@
+{
+  "name": "سجل إنتاج البيض للمزارع",
+  "short_name": "إنتاج البيض",
+  "description": "تطبيق متابعة وتسجيل إنتاج البيض اليومي لجميع العنابر",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f4ee",
+  "theme_color": "#1d6a45",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./Code_Generated_Image.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
