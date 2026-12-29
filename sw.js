@@ -1,11 +1,12 @@
 const CACHE_NAME = 'egg-farm-pwa-v1';
 
 const LOCAL_ASSETS = [
-  './',
+  'egg-farm-pwa-v2',
   './index.html',
   './style.css',
   './main.js',
   './Code_Generated_Image.jpeg',
+  './icon.png',
   './manifest.json'
 ];
 
