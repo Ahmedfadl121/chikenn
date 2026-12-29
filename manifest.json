@@ -12,9 +12,9 @@
   "dir": "rtl",
  "icons": [
   {
-    "src": "./icon.png",
+    "src": "./icon.jpng",
     "sizes": "512x512",
-    "type": "image/png",
+    "type": "image/jpng",
     "purpose": "any"
   }
  ]
