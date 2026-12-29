@@ -6,7 +6,7 @@ const LOCAL_ASSETS = [
   './style.css',
   './main.js',
   './Code_Generated_Image.jpeg',
-  './icon.png',
+  './icon.jpeg',
   './manifest.json'
 ];
 
